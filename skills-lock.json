@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "skills": {
+    "analyzing-api-gateway-access-logs": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-api-gateway-access-logs/SKILL.md",
+      "computedHash": "5f7c2c96b325168ffb908f0969158eb20da862a8c3badfedf9745d170e6a5a24"
+    },
+    "analyzing-malicious-pdf-with-peepdf": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-malicious-pdf-with-peepdf/SKILL.md",
+      "computedHash": "38190ca53e1771189b535585194f5ba3da80f6d08515712052e4d829826b2b70"
+    },
+    "analyzing-pdf-malware-with-pdfid": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-pdf-malware-with-pdfid/SKILL.md",
+      "computedHash": "252e2aeef2254990fd6b2a91cd784d740a0387517a0ebc30525bd3639b6962f9"
+    },
+    "analyzing-web-server-logs-for-intrusion": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-web-server-logs-for-intrusion/SKILL.md",
+      "computedHash": "d195d50c18c40f5fba6799ec5c652e7e240fbecc536b430a9369c476f3b158c2"
+    },
+    "conducting-api-security-testing": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/conducting-api-security-testing/SKILL.md",
+      "computedHash": "e1183a3dde5770a77f9b88115fc9cc2f59ce2bd81f8e5275140930926a5dafa2"
+    },
+    "detecting-api-enumeration-attacks": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/detecting-api-enumeration-attacks/SKILL.md",
+      "computedHash": "bd0d0f78c3410c5ebc070160ac5bedf71a44af438efca7581e2d7843d847cd86"
+    },
+    "detecting-shadow-api-endpoints": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/detecting-shadow-api-endpoints/SKILL.md",
+      "computedHash": "117ce140437de380014e7ad8f0abd74d115f6d4e04f8196154b72bd13343451e"
+    },
+    "detecting-sql-injection-via-waf-logs": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/detecting-sql-injection-via-waf-logs/SKILL.md",
+      "computedHash": "4b8925e4c1ced068dbd56f0cc9ae182e0fda56a903c8c56d65a4c3afe22b6ba9"
+    },
+    "exploiting-api-injection-vulnerabilities": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/exploiting-api-injection-vulnerabilities/SKILL.md",
+      "computedHash": "2fdd51f9dbf21f473144a2c3468d8d8e45a4c2c0e62f5403ebc9f512a1f0cab3"
+    },
+    "exploiting-excessive-data-exposure-in-api": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/exploiting-excessive-data-exposure-in-api/SKILL.md",
+      "computedHash": "611e9ae9a1a18e66209f6de5f95044911ab1864c8296a90d0868a1ceb1d65257"
+    },
+    "exploiting-mass-assignment-in-rest-apis": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/exploiting-mass-assignment-in-rest-apis/SKILL.md",
+      "computedHash": "08531d207eb6a8bd2a48a88a28a2e161fd72f524d8a52f0937cb425610f3d53c"
+    },
+    "exploiting-sql-injection-vulnerabilities": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/exploiting-sql-injection-vulnerabilities/SKILL.md",
+      "computedHash": "1ed977c2d0c4a588ca414a855943f720148c03fb78546a2e0cd2658813341e95"
+    },
+    "implementing-api-rate-limiting-and-throttling": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/implementing-api-rate-limiting-and-throttling/SKILL.md",
+      "computedHash": "4e8767eff25530a12d3a352b7fdfbfde472f5d255175e7095b2951f5b4383c22"
+    },
+    "implementing-api-schema-validation-security": {
+      "source": "mukul975/Anthropic-Cybersecurity-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/implementing-api-schema-validation-security/SKILL.md",
+      "computedHash": "979737099ffd9fdae5cc84b92f0102153629058bd13fc5375258307974ece9d3"
+    }
+  }
+}
